@@ -118,6 +118,16 @@ code {
   border: 1px solid var(--border-color);
 }
 
+/* Keep fenced blocks readable: Shiki paints light text on a dark <pre>,
+   so the inline-code background must not cover the <code> inside it. */
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  font-size: inherit;
+}
+
 /* Grid & Layout Utilities */
 .container {
   width: 100%;
